@@ -1,0 +1,169 @@
+.login-container {
+/*  min-height: 100vh;*/
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('../../../assets/img/bg3.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  padding: 70px 240px;
+  overflow: hidden;
+  border:10px solid #fff;
+}
+
+  .login-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(3px);
+    z-index: 0;
+  }
+
+  .login-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.2) 0%, rgba(0, 0, 0, 0.5) 100%);
+    pointer-events: none;
+    z-index: 0;
+  }
+.login-container-fluid {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background-color: #000;
+  align-items: center;
+  min-height: 100vh;
+}
+.login-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+/*  width: 100%;*/
+  width: 420px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 1;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+  background: white;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+
+  .form-input:focus {
+    outline: none;
+    border-color: #1976d2;
+  }
+
+  .form-input::placeholder {
+    color: #9e9e9e;
+  }
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkbox-input {
+  width: 18px;
+  height: 18px;
+  margin-right: 8px;
+  cursor: pointer;
+  accent-color: #1976d2;
+}
+
+.checkbox-label {
+  font-size: 14px;
+  color: #424242;
+  cursor: pointer;
+}
+
+.forgot-password {
+  color: #1976d2;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+  .forgot-password:hover {
+    color: #1565c0;
+    text-decoration: underline;
+  }
+
+.sign-in-button {
+  width: 100%;
+  padding: 14px;
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+  .sign-in-button:hover:not(:disabled) {
+    background-color: #1565c0;
+    transform: translateY(-1px);
+  }
+
+  .sign-in-button:active:not(:disabled) {
+    transform: translateY(0);
+  }
+
+  .sign-in-button:disabled {
+    background-color: #bdbdbd;
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 30px 20px;
+  }
+
+  .form-options {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .forgot-password {
+    margin-top: 10px;
+  }
+}
